@@ -17,17 +17,11 @@ Things you will need:
 You’ll probably want to start with making a new cable or extension first that will run from the ender 3 v2 screen to the GPIO pins on the raspberry Pi. This is what odwdinc has for the cable routing:
 
 Rx = GPIO14 (Tx)
-
 Tx = GPIO15 (Rx)
-
 Ent = GPIO13
-
 A = GPIO19
-
 B = GPIO26
-
 Vcc = 2 (5v)
-
 Gnd = 6 (GND)
 
 What I did to make it easier for me to keep track of the wires was to draw it up in MS paint. I made text boxes for the pin locations and then drew in the wire colours that I had. Here is what I did: https://imgur.com/cKBuQgg . I googled Rpi pinout and ender 3 v2 screen pinout the show me where the pins are.
@@ -80,21 +74,21 @@ sudo nano /home/pi/DWIN_T5UIC1_LCD/run.py
 
 Paste in the following text:
 
-#!/usr/bin/env python3
-from dwinlcd import DWIN_LCD
-encoder_Pins = (26, 19)
-button_Pin = 13
-LCD_COM_Port = '/dev/ttyAMA0'
-API_Key = 'XXXXXX'
-DWINLCD = DWIN_LCD(
-LCD\_COM\_Port,
+`#!/usr/bin/env python3`
+`from dwinlcd import DWIN_LCD`
 
-encoder\_Pins,
+`encoder_Pins = (26, 19)`
+`button_Pin = 13`
+`LCD_COM_Port = '/dev/ttyAMA0'`
+`API_Key = 'XXXXXX'`
 
-button\_Pin,
+`DWINLCD = DWIN_LCD(`
+	`LCD_COM_Port,`
+	`encoder_Pins,`
+	`button_Pin,`
+	`API_Key`
+`)`
 
-API\_Key
-)
 Before closing you need to login your octoprint and get your API key from the settings and paste it in replacing the XXXXXX (keep the ‘ ’ and put your API in between them). You can now write out and exit.
 
 python3 ./run.py this should say something like connected and boot ok
