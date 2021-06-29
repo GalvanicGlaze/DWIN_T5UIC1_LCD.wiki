@@ -34,7 +34,7 @@ Ok now that the cable is out of the way turn on the pi and fire up Putty and log
 
 Disable Linux serial console: <- not sure if this was needed but I did it anyways
 
-In putty paste: sudo raspi-config (copy and then right click in putty to paste) and enter your password again
+In putty paste: sudo raspi-config  (copy and then right click in putty to paste) and enter your password again
 
 Select option 3 - Interface Options.
 
@@ -74,20 +74,20 @@ sudo nano /home/pi/DWIN_T5UIC1_LCD/run.py
 
 Paste in the following text:
 
-`#!/usr/bin/env python3`
-`from dwinlcd import DWIN_LCD`
+#!/usr/bin/env python3
+from dwinlcd import DWIN_LCD
 
-`encoder_Pins = (26, 19)`
-`button_Pin = 13`
-`LCD_COM_Port = '/dev/ttyAMA0'`
-`API_Key = 'XXXXXX'`
+encoder_Pins = (26, 19)
+button_Pin = 13
+LCD_COM_Port = '/dev/ttyAMA0'
+API_Key = 'XXXXXX'
 
-`DWINLCD = DWIN_LCD(`
-	`LCD_COM_Port,`
-	`encoder_Pins,`
-	`button_Pin,`
-	`API_Key`
-`)`
+DWINLCD = DWIN_LCD(
+	LCD_COM_Port,
+	encoder_Pins,
+	button_Pin,
+	API_Key
+)
 
 Before closing you need to login your octoprint and get your API key from the settings and paste it in replacing the XXXXXX (keep the ‘ ’ and put your API in between them). You can now write out and exit.
 
