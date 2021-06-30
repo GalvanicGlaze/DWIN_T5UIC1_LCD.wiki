@@ -30,11 +30,11 @@ You’ll probably want to start with making a new cable or extension first that 
 
 What I did to make it easier for me to keep track of the wires was to draw it up in MS paint. I made text boxes for the pin locations and then drew in the wire colours that I had. Here is what I did: https://imgur.com/cKBuQgg . I googled Rpi pinout and ender 3 v2 screen pinout the show me where the pins are.
 
-![](https://imgur.com/cKBuQgg)
+![](https://i.imgur.com/cKBuQgg.png)
 
 I did it again with the stock wire cables for this post, don’t know if it will be more useful: https://imgur.com/m1Dxqtu
 
-![](https://imgur.com/m1Dxqtu)
+![](https://i.imgur.com/m1Dxqtu.png)
 
 TIP: I used 2 5pin dupont connectors for the screen so I could line up the empty slots and know they are in the right orientation and I used 4 and 5 pin dupont for the pi side so it’s easier to line up with the edge on the board and to help again with orientation but this is not needed if you don’t want to.
 
