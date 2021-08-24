@@ -2,6 +2,8 @@ Some genius figured out how to use the ender 3 v2 display with Klipper using Oct
 
 Thanks to odwdinc for your work check out his github page: https://github.com/odwdinc/DWIN_T5UIC1_LCD
 
+If you are using moonraker i would recommend you try out this fork: https://github.com/bustedlogic/DWIN_T5UIC1_LCD
+
 This had been around for two months already but I missed it somehow, I’ve been waiting for someone to do this.
 
 You can follow his github page to get it done but ill run through how I did it to my Klipper running octoprint (save people some time having to google simple stuff like editing a file with putty like I had to do).
